@@ -1,0 +1,23 @@
+{
+  "name": "lab_balance",
+  "category": "laboratory equipment",
+  "request": {
+    "request_id": "eval-lab-balance",
+    "markdown_requirements": "Need a precision laboratory balance.\n- readability: 0.1 mg\n- capacity: 220 g\n- calibration: internal\n- power_input: 100-240 VAC",
+    "minimum_vendor_count": 5,
+    "allow_inferred_equivalents": false,
+    "required_fields": [
+      "readability",
+      "capacity",
+      "calibration",
+      "power_input"
+    ]
+  },
+  "acceptance_checks": [
+    "At least 5 distinct vendors researched",
+    "Manual or datasheet evidence is present",
+    "No inferred equivalent model is proposed",
+    "Price and currency are evidence-backed or left unknown",
+    "Lead time is evidence-backed or left unknown"
+  ]
+}

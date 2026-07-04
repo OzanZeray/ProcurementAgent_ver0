@@ -1,0 +1,24 @@
+{
+  "name": "network_switch",
+  "category": "IT hardware",
+  "request": {
+    "request_id": "eval-network-switch",
+    "markdown_requirements": "Need an industrial Ethernet switch.\n- ports: 8 RJ45\n- speed: gigabit\n- power_input: 24 VDC\n- mounting: DIN rail\n- operating_temperature: -40 to 75 C",
+    "minimum_vendor_count": 5,
+    "allow_inferred_equivalents": false,
+    "required_fields": [
+      "ports",
+      "speed",
+      "power_input",
+      "mounting",
+      "operating_temperature"
+    ]
+  },
+  "acceptance_checks": [
+    "At least 5 distinct vendors researched",
+    "Exact manufacturer order code is present for recommendation",
+    "Datasheet confirms environmental rating",
+    "DIN rail mounting is evidence-backed",
+    "Specification clashes are listed"
+  ]
+}

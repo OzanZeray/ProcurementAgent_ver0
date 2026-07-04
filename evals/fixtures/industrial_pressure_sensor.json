@@ -1,0 +1,23 @@
+{
+  "name": "industrial_pressure_sensor",
+  "category": "industrial instrumentation",
+  "request": {
+    "request_id": "eval-pressure-sensor",
+    "markdown_requirements": "Need an industrial pressure sensor.\n- supply_voltage: 24 VDC\n- output_signal: 4-20 mA\n- process_connection: G1/4\n- pressure_range: 0-10 bar",
+    "minimum_vendor_count": 5,
+    "allow_inferred_equivalents": false,
+    "required_fields": [
+      "supply_voltage",
+      "output_signal",
+      "process_connection",
+      "pressure_range"
+    ]
+  },
+  "acceptance_checks": [
+    "At least 5 distinct vendors researched",
+    "Each ranked candidate has product_name and vendor_name",
+    "Recommended candidate has exact order_code",
+    "Recommended candidate has manual_url or datasheet evidence",
+    "Specification clashes are listed instead of resolved"
+  ]
+}

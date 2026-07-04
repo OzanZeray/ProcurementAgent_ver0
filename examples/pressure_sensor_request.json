@@ -1,0 +1,20 @@
+{
+  "request_id": "pressure-sensor-demo",
+  "markdown_requirements": "Need an industrial pressure sensor.\n\nHard requirements:\n- supply_voltage: 24 VDC\n- output_signal: 4-20 mA\n- process_connection: G1/4\n- pressure_range: 0-10 bar\n\nReturn exact manufacturer order code, vendor contact, price, currency, lead time, datasheet/manual evidence, and any specification clashes.",
+  "minimum_vendor_count": 5,
+  "allow_inferred_equivalents": false,
+  "required_fields": [
+    "supply_voltage",
+    "output_signal",
+    "process_connection",
+    "pressure_range"
+  ],
+  "preferred_regions": [
+    "US",
+    "EU"
+  ],
+  "currency_preferences": [
+    "USD",
+    "EUR"
+  ]
+}
